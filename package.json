@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "backend file for project",
+  "keywords": [
+    "backend",
+    "project"
+  ],
+  "license": "ISC",
+  "author": "uday-mehta",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "dev"
+  }
+}
